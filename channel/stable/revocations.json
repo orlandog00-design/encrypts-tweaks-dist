@@ -1,4 +1,7 @@
 {
-  "revoked": [],
-  "minVersion": ""
+  "Revoked": [
+    "4171432591050984"
+  ],
+  "Suspended": {},
+  "MinVersion": ""
 }
