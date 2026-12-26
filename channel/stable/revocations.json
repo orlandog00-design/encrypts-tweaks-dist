@@ -1,5 +1,7 @@
 {
-  "revoked": [],
+  "revoked": [
+    "LIC-20261224-CFD9"
+  ],
   "suspended": {},
   "minVersion": ""
 }
