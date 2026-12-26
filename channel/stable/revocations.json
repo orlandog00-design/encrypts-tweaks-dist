@@ -1,8 +1,7 @@
 {
-  "Revoked": [
-    "4171432591050984",
+  "revoked": [
     "LIC-20261224-CFD9"
   ],
-  "Suspended": {},
-  "MinVersion": ""
+  "suspended": {},
+  "minVersion": ""
 }
